@@ -1,0 +1,31 @@
+:root { --ink: #1c2b33; --muted: #5d6f78; --line: #d5dee2; --accent: #0b6470; }
+* { box-sizing: border-box; }
+body { margin: 0; color: var(--ink); background: #f3f6f7; font: 16px/1.55 "Segoe UI", system-ui, sans-serif; }
+.layout { display: grid; grid-template-columns: 300px 1fr; min-height: 100vh; }
+aside { background: #fff; border-right: 1px solid var(--line); padding: 24px 20px; }
+h1 { font-size: 20px; margin: 0 0 20px; }
+h2 { font-size: 14px; color: var(--muted); margin: 28px 0 8px; }
+ul { list-style: none; margin: 0; padding: 0; }
+li { display: flex; justify-content: space-between; gap: 10px; padding: 8px 0; border-bottom: 1px solid var(--line); }
+li div { min-width: 0; }
+li strong { display: block; font-weight: 600; font-size: 14px; overflow-wrap: anywhere; }
+small { color: var(--muted); white-space: nowrap; }
+button, .upload { font: inherit; font-weight: 600; cursor: pointer; border: 0; border-radius: 6px; background: var(--accent); color: #fff; padding: 10px 20px; }
+.upload { display: block; text-align: center; }
+.upload input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.upload:focus-within, button:focus-visible, form input:focus-visible { outline: 3px solid #7fc4cd; outline-offset: 1px; }
+button:disabled, .disabled { opacity: .55; cursor: default; }
+.link { background: none; color: var(--accent); padding: 0; font-size: 14px; }
+.past { text-align: left; overflow-wrap: anywhere; }
+main { padding: 32px; max-width: 900px; width: 100%; }
+form { display: flex; gap: 10px; }
+form input { flex: 1; min-width: 0; font: inherit; padding: 10px 14px; border: 1px solid #9fb0b7; border-radius: 6px; }
+.status { min-height: 24px; margin: 10px 0; color: var(--muted); }
+.error { background: #fdecea; color: #8c1d18; padding: 10px 14px; border-radius: 6px; }
+.empty { color: var(--muted); }
+article { background: #fff; border: 1px solid var(--line); border-radius: 8px; padding: 16px 20px; margin-bottom: 14px; }
+article header { display: flex; justify-content: space-between; gap: 12px; font-weight: 600; overflow-wrap: anywhere; }
+article p { margin: 8px 0 0; }
+.score { color: var(--accent); font-variant-numeric: tabular-nums; }
+mark { background: #ffe9a3; color: inherit; }
+@media (max-width: 760px) { .layout { grid-template-columns: 1fr; } aside { border-right: 0; } main { padding: 20px; } }
